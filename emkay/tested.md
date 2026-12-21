@@ -10,13 +10,18 @@ ticked here.
 | Emkay thinking with the house (Emkay Home over HiveMind) | Mycroft Mark II (Raspberry Pi 4, 2 GB) | Works: sentences up, Danish answers down and spoken on the device. About 0.8 GB used, 1 GB free. |
 | The emkay-bootable image boots, panel, Wi-Fi by QR | Mark II and in a container | Works ([emkay-bootable](https://github.com/emkay-voice/emkay-bootable)) |
 
-## Missing – the big one
+## The big one – the skills' screens from the house
 
-- [ ] **The skills' screens from the house.** An Emkay that thinks with the house shows its face, but
-      not yet what the skills show – the teachers' pictures, the board games, the recipe steps. That
-      comes through HiveMind's GUI, which isn't done ([#1](https://github.com/emkay-voice/emkay-reference/issues/1), [emkay-bootable#10](https://github.com/emkay-voice/emkay-bootable/issues/10)).
-      The screen is the reason for this device, so until it works a small Emkay must think on its own
-      (the light profile) to show the skills' screens – or have the memory to run everything (4 GB).
+- [x] **The house sends them.** Since ovos-bus-client 2.11.30a1 a skill's screen is sent as an answer
+      to the sentence it handles, so HiveMind delivers it to the Emkay that asked. Tried on the house
+      on 21 Dec 2026: "what time is it", sent as if from a satellite, came back as `gui.page.show`
+      with that satellite as the destination.
+- [ ] **An Emkay shows them.** Not seen on a real device yet. The plan – a hybrid that keeps a few
+      skills of its own and asks the house the rest – is in
+      [emkay-bootable/docs/hybrid.md](https://github.com/emkay-voice/emkay-bootable/blob/main/docs/hybrid.md)
+      ([#1](https://github.com/emkay-voice/emkay-reference/issues/1), [emkay-bootable#15](https://github.com/emkay-voice/emkay-bootable/issues/15)).
+      Until then a small Emkay that should show the skills' screens thinks on its own (the light
+      profile), or has the memory to run everything (4 GB).
 
 ## Not tried yet
 
