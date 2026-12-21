@@ -43,8 +43,12 @@ sources. A maker buying thousands pays far less.
 - **The house: at least 4 GB, 8 GB recommended.** OpenVoiceOS with all of Emkay's skills and speech
   for several rooms.
 
-How we measure it: [emkay-bootable#3](https://github.com/emkay-voice/emkay-bootable/issues/3) and
-this repo's issues.
+One thing is missing before a small Emkay can lean on the house: the skills' screens. With the house
+it shows its face, but not yet the teachers', games' and recipes' screens – see
+[emkay/tested.md](emkay/tested.md#missing--the-big-one).
+
+How we measure it: [emkay-bootable#13](https://github.com/emkay-voice/emkay-bootable/issues/13), and the house in
+[#2](https://github.com/emkay-voice/emkay-reference/issues/2).
 
 ## Read more
 

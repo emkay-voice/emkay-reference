@@ -44,6 +44,8 @@ all the rooms quickly.
 
 ## Not tried yet
 
+Tracked in [#2](https://github.com/emkay-voice/emkay-reference/issues/2).
+
 - [ ] Emkay Home on a Raspberry Pi 5 (4 GB and 8 GB): memory with all skills, how many rooms it can
       listen for at once, how fast the speech is.
 - [ ] Danish and English speech for three rooms at the same time on a Pi 5 – or whether the house

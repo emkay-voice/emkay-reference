@@ -37,6 +37,7 @@ until you turn it on there.
 
 ## 5. A body
 
-The [Emkay Capsule](https://github.com/emkay-voice/emkay-capsule) is getting a Raspberry Pi variant:
+The [Emkay Capsule](https://github.com/emkay-voice/emkay-capsule) is getting a Raspberry Pi variant
+([emkay-capsule#1](https://github.com/emkay-voice/emkay-capsule/issues/1)):
 the display in front, the mic array under the white cap, the speaker in the foot, one USB-C cable
 out of the back. Until then, any case that keeps the microphones free and lets the speaker breathe.
