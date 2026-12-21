@@ -58,7 +58,8 @@ How we measure it: [emkay-bootable#13](https://github.com/emkay-voice/emkay-boot
 - The software is [emkay-bootable](https://github.com/emkay-voice/emkay-bootable): flash it and
   switch on, nothing is installed afterwards.
 - A body for it: [Emkay Capsule](https://github.com/emkay-voice/emkay-capsule) (a Raspberry Pi
-  variant is planned).
+  variant is planned), or build one from LEGO® bricks:
+  [Emkay Brick](https://github.com/emkay-voice/emkay-brick).
 - On the web: [emkay.ai/makers](https://emkay.ai/makers/)
 
 ## Questions and ideas
@@ -72,4 +73,5 @@ build, change and sell it, also without sharing their changes. Emkay's software 
 We ask products built on it to say so – see [makers.md](makers.md#name-and-credit).
 
 Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this project.
 Raspberry Pi is a trademark of Raspberry Pi Ltd; other product names belong to their owners.
